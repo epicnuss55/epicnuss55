@@ -1,7 +1,5 @@
-<a href="https://epicnuss55.dev/" >
-    <p align="center">
-        <img src="./assets//title.svg" alt="Alt text" width="200" />
-    </p>
+<a href="https://epicnuss55.dev/">
+        <img src="./assets//title.svg" alt="Alt text" width="100%" />
 </a>
 <img src="./assets/seperator.svg" alt="Alt text" width="100%" />
 
