@@ -1,0 +1,22 @@
+<svg id="titleText" width="400" height="2" viewBox="0 0 400 2"  xmlns="http://www.w3.org/2000/svg">
+  <g id="titleTextG" stroke-linecap="round" fill-rule="nonzero" stroke="#ff00ff" stroke-width="2">
+  <defs>
+  <linearGradient id="outerStroke" gradientUnits="userSpaceOnUse" x1="0%" y1="0%" x2="100%" y2="0%" spreadMethod="reflect">
+    <stop id="titleTextStrokeStart" offset="0%" stop-color="#ff00ff" />
+    <stop id="titleTextStrokeEnd" offset="100%" stop-color="#00ffff" />
+    <animateTransform
+      attributeName="gradientTransform"
+      type="translate"
+      from="0 0"
+      to="800 0"
+      dur="1s"
+      repeatCount="indefinite"
+    />
+  </linearGradient>
+
+  </defs>
+    <g stroke-width="1" fill-opacity="1" stroke="url(#outerStroke)">
+      <line x1="5" x2="395" y1="0.5" y2="0.5" />
+    </g>
+  </g>
+</svg>
