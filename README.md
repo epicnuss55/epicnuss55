@@ -28,13 +28,13 @@ My main languages are **C#**, **Java** and **Typescript**. although I know plent
     <img src="./assets/tech/GCC.svg" alt="GCC" width="50">
     <img src="./assets/tech/Gentoo.svg" alt="Gentoo" width="50">
     <img src="./assets/tech/Git.svg" alt="Git" width="50">
-    <img src="./assets/tech/Github.svg" alt="Github" width="50">
+    <img src="./assets/tech/GitHub.svg" alt="Github" width="50">
     <img src="./assets/tech/Godot Engine.svg" alt="Godot" width="50">
     <img src="./assets/tech/Gradle.svg" alt="Gradle" width="50">
     <img src="./assets/tech/HTML5.svg" alt="HTML5" width="50">
     <img src="./assets/tech/IntelliJ IDEA.svg" alt="IntelliJ" width="50">
     <img src="./assets/tech/Java.svg" alt="Java" width="50">
-    <img src="./assets/tech/Javascript.svg" alt="Javascript" width="50">
+    <img src="./assets/tech/JavaScript.svg" alt="Javascript" width="50">
     <img src="./assets/tech/Linux.svg" alt="Linux" width="50">
     <img src="./assets/tech/Lua.svg" alt="Lua" width="50">
     <img src="./assets/tech/Markdown.svg" alt="Markdown" width="50">
