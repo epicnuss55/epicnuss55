@@ -1,5 +1,5 @@
 <a href="https://epicnuss55.dev/" >
-    <p align="center">
+    <p align-content="center">
         <img src="./assets//title.svg" alt="Alt text" width="200" />
     </p>
 </a>
